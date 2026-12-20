@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f9ff" rx="10"/>
+  <g transform="translate(100, 100)">
+    <!-- Hand silhouette -->
+    <path d="M-20 -50 L-20 -20 L-35 -20 L-35 30 L-20 30 L-20 50 L20 50 L20 30 L35 30 L35 -20 L20 -20 L20 -50 Z" fill="#2563eb" opacity="0.3"/>
+    <circle cx="0" cy="-30" r="15" fill="#2563eb" opacity="0.5"/>
+    <text x="0" y="60" font-size="12" text-anchor="middle" fill="#64748b">ISL Hand Sign</text>
+  </g>
+</svg>

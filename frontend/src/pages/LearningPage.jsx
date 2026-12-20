@@ -17,45 +17,45 @@ const LearningPage = () => {
 
   const signsData = {
     alphabet: [
-      { sign: 'A', meaning: 'Letter A', description: 'ISL: Closed fist with thumb resting on the side of the index finger' },
-      { sign: 'B', meaning: 'Letter B', description: 'ISL: Flat hand with fingers together and thumb tucked across the palm' },
-      { sign: 'C', meaning: 'Letter C', description: 'ISL: Curved hand forming a C shape, fingers and thumb curved' },
-      { sign: 'D', meaning: 'Letter D', description: 'ISL: Index finger pointing up, other fingers curved down, thumb extended' },
-      { sign: 'E', meaning: 'Letter E', description: 'ISL: Fingers curved down touching thumb, palm facing forward' },
-      { sign: 'F', meaning: 'Letter F', description: 'ISL: Index finger and thumb touching to form circle, other fingers extended up' },
-      { sign: 'G', meaning: 'Letter G', description: 'ISL: Index finger and thumb extended sideways, palm facing left' },
-      { sign: 'H', meaning: 'Letter H', description: 'ISL: Index and middle fingers extended sideways, palm facing down' },
-      { sign: 'I', meaning: 'Letter I', description: 'ISL: Pinky finger extended upward, other fingers closed in fist' },
-      { sign: 'J', meaning: 'Letter J', description: 'ISL: Like I but with a hook motion moving from left to right' },
-      { sign: 'K', meaning: 'Letter K', description: 'ISL: Index and middle fingers up, thumb between them pointing forward' },
-      { sign: 'L', meaning: 'Letter L', description: 'ISL: Thumb and index finger extended at right angle forming L shape' },
-      { sign: 'M', meaning: 'Letter M', description: 'ISL: Three fingers (index, middle, ring) over thumb, palm facing inward' },
-      { sign: 'N', meaning: 'Letter N', description: 'ISL: Two fingers (index, middle) over thumb, palm facing inward' },
-      { sign: 'O', meaning: 'Letter O', description: 'ISL: Fingers and thumb curved to form a circle/O shape' },
-      { sign: 'P', meaning: 'Letter P', description: 'ISL: Like K but pointing downward, palm facing down' },
-      { sign: 'Q', meaning: 'Letter Q', description: 'ISL: Like G but pointing downward, palm facing down' },
-      { sign: 'R', meaning: 'Letter R', description: 'ISL: Index and middle fingers crossed over each other' },
-      { sign: 'S', meaning: 'Letter S', description: 'ISL: Fist with thumb across the front of the fingers' },
-      { sign: 'T', meaning: 'Letter T', description: 'ISL: Thumb tucked between index and middle fingers' },
-      { sign: 'U', meaning: 'Letter U', description: 'ISL: Index and middle fingers together pointing upward' },
-      { sign: 'V', meaning: 'Letter V', description: 'ISL: Index and middle fingers spread apart in V shape' },
-      { sign: 'W', meaning: 'Letter W', description: 'ISL: Three fingers (index, middle, ring) spread apart' },
-      { sign: 'X', meaning: 'Letter X', description: 'ISL: Index finger hooked like a claw, other fingers closed' },
-      { sign: 'Y', meaning: 'Letter Y', description: 'ISL: Thumb and pinky extended outward, other fingers closed' },
-      { sign: 'Z', meaning: 'Letter Z', description: 'ISL: Index finger draws Z shape in the air' },
+      { sign: 'A', meaning: 'Letter A', description: 'ISL: Closed fist with thumb resting on the side of the index finger', image: '/images/isl/A.svg' },
+      { sign: 'B', meaning: 'Letter B', description: 'ISL: Flat hand with fingers together and thumb tucked across the palm', image: '/images/isl/B.svg' },
+      { sign: 'C', meaning: 'Letter C', description: 'ISL: Curved hand forming a C shape, fingers and thumb curved', image: '/images/isl/C.svg' },
+      { sign: 'D', meaning: 'Letter D', description: 'ISL: Index finger pointing up, other fingers curved down, thumb extended', image: '/images/isl/D.svg' },
+      { sign: 'E', meaning: 'Letter E', description: 'ISL: Fingers curved down touching thumb, palm facing forward', image: '/images/isl/E.svg' },
+      { sign: 'F', meaning: 'Letter F', description: 'ISL: Index finger and thumb touching to form circle, other fingers extended up', image: '/images/isl/F.svg' },
+      { sign: 'G', meaning: 'Letter G', description: 'ISL: Index finger and thumb extended sideways, palm facing left', image: '/images/isl/G.svg' },
+      { sign: 'H', meaning: 'Letter H', description: 'ISL: Index and middle fingers extended sideways, palm facing down', image: '/images/isl/H.svg' },
+      { sign: 'I', meaning: 'Letter I', description: 'ISL: Pinky finger extended upward, other fingers closed in fist', image: '/images/isl/I.svg' },
+      { sign: 'J', meaning: 'Letter J', description: 'ISL: Like I but with a hook motion moving from left to right', image: '/images/isl/J.svg' },
+      { sign: 'K', meaning: 'Letter K', description: 'ISL: Index and middle fingers up, thumb between them pointing forward', image: '/images/isl/K.svg' },
+      { sign: 'L', meaning: 'Letter L', description: 'ISL: Thumb and index finger extended at right angle forming L shape', image: '/images/isl/L.svg' },
+      { sign: 'M', meaning: 'Letter M', description: 'ISL: Three fingers (index, middle, ring) over thumb, palm facing inward', image: '/images/isl/M.svg' },
+      { sign: 'N', meaning: 'Letter N', description: 'ISL: Two fingers (index, middle) over thumb, palm facing inward', image: '/images/isl/N.svg' },
+      { sign: 'O', meaning: 'Letter O', description: 'ISL: Fingers and thumb curved to form a circle/O shape', image: '/images/isl/O.svg' },
+      { sign: 'P', meaning: 'Letter P', description: 'ISL: Like K but pointing downward, palm facing down', image: '/images/isl/P.svg' },
+      { sign: 'Q', meaning: 'Letter Q', description: 'ISL: Like G but pointing downward, palm facing down', image: '/images/isl/Q.svg' },
+      { sign: 'R', meaning: 'Letter R', description: 'ISL: Index and middle fingers crossed over each other', image: '/images/isl/R.svg' },
+      { sign: 'S', meaning: 'Letter S', description: 'ISL: Fist with thumb across the front of the fingers', image: '/images/isl/S.svg' },
+      { sign: 'T', meaning: 'Letter T', description: 'ISL: Thumb tucked between index and middle fingers', image: '/images/isl/T.svg' },
+      { sign: 'U', meaning: 'Letter U', description: 'ISL: Index and middle fingers together pointing upward', image: '/images/isl/U.svg' },
+      { sign: 'V', meaning: 'Letter V', description: 'ISL: Index and middle fingers spread apart in V shape', image: '/images/isl/V.svg' },
+      { sign: 'W', meaning: 'Letter W', description: 'ISL: Three fingers (index, middle, ring) spread apart', image: '/images/isl/W.svg' },
+      { sign: 'X', meaning: 'Letter X', description: 'ISL: Index finger hooked like a claw, other fingers closed', image: '/images/isl/X.svg' },
+      { sign: 'Y', meaning: 'Letter Y', description: 'ISL: Thumb and pinky extended outward, other fingers closed', image: '/images/isl/Y.svg' },
+      { sign: 'Z', meaning: 'Letter Z', description: 'ISL: Index finger draws Z shape in the air', image: '/images/isl/Z.svg' },
     ],
     numbers: [
-      { sign: '0', meaning: 'Zero', description: 'ISL: Closed fist with thumb tucked inside fingers' },
-      { sign: '1', meaning: 'One', description: 'ISL: Index finger extended upward, other fingers closed' },
-      { sign: '2', meaning: 'Two', description: 'ISL: Index and middle fingers extended upward, others closed' },
-      { sign: '3', meaning: 'Three', description: 'ISL: Index, middle, and ring fingers extended upward, thumb and pinky closed' },
-      { sign: '4', meaning: 'Four', description: 'ISL: All fingers except thumb extended upward' },
-      { sign: '5', meaning: 'Five', description: 'ISL: All five fingers extended and spread apart' },
-      { sign: '6', meaning: 'Six', description: 'ISL: Thumb touches pinky finger, other three fingers extended' },
-      { sign: '7', meaning: 'Seven', description: 'ISL: Thumb touches ring finger, other three fingers extended' },
-      { sign: '8', meaning: 'Eight', description: 'ISL: Thumb touches middle finger, other three fingers extended' },
-      { sign: '9', meaning: 'Nine', description: 'ISL: Thumb touches index finger, other three fingers extended' },
-      { sign: '10', meaning: 'Ten', description: 'ISL: Thumb extended sideways, fist with other fingers closed' },
+      { sign: '0', meaning: 'Zero', description: 'ISL: Closed fist with thumb tucked inside fingers', image: '/images/isl/0.svg' },
+      { sign: '1', meaning: 'One', description: 'ISL: Index finger extended upward, other fingers closed', image: '/images/isl/1.svg' },
+      { sign: '2', meaning: 'Two', description: 'ISL: Index and middle fingers extended upward, others closed', image: '/images/isl/2.svg' },
+      { sign: '3', meaning: 'Three', description: 'ISL: Index, middle, and ring fingers extended upward, thumb and pinky closed', image: '/images/isl/3.svg' },
+      { sign: '4', meaning: 'Four', description: 'ISL: All fingers except thumb extended upward', image: '/images/isl/4.svg' },
+      { sign: '5', meaning: 'Five', description: 'ISL: All five fingers extended and spread apart', image: '/images/isl/5.svg' },
+      { sign: '6', meaning: 'Six', description: 'ISL: Thumb touches pinky finger, other three fingers extended', image: '/images/isl/6.svg' },
+      { sign: '7', meaning: 'Seven', description: 'ISL: Thumb touches ring finger, other three fingers extended', image: '/images/isl/7.svg' },
+      { sign: '8', meaning: 'Eight', description: 'ISL: Thumb touches middle finger, other three fingers extended', image: '/images/isl/8.svg' },
+      { sign: '9', meaning: 'Nine', description: 'ISL: Thumb touches index finger, other three fingers extended', image: '/images/isl/9.svg' },
+      { sign: '10', meaning: 'Ten', description: 'ISL: Thumb extended sideways, fist with other fingers closed', image: '/images/isl/10.svg' },
     ],
     greetings: [
       { sign: 'Hello', meaning: 'Hello', description: 'Wave hand near forehead' },
@@ -167,6 +167,28 @@ const LearningPage = () => {
                 ) : (
                   <ChevronDown className="h-5 w-5 text-gray-400" />
                 )}
+              </div>
+              <div className="mb-3 flex justify-center">
+                {sign.image ? (
+                  <img 
+                    src={sign.image} 
+                    alt={`ISL sign for ${sign.sign}`}
+                    className="w-32 h-32 object-contain rounded-lg bg-gray-50"
+                    onError={(e) => {
+                      e.target.style.display = 'none';
+                      e.target.nextElementSibling.style.display = 'flex';
+                    }}
+                  />
+                ) : null}
+                <div 
+                  className="w-32 h-32 bg-gradient-to-br from-blue-50 to-teal-50 rounded-lg flex items-center justify-center text-gray-400 text-sm hidden"
+                  style={{ display: sign.image ? 'none' : 'flex' }}
+                >
+                  <div className="text-center">
+                    <div className="text-4xl font-bold text-primary mb-1">{sign.sign}</div>
+                    <div className="text-xs">Image coming soon</div>
+                  </div>
+                </div>
               </div>
               <h3 className="text-2xl font-bold text-[#172B4D] mb-1">{sign.sign}</h3>
               <p className="text-gray-600 text-sm mb-2">{sign.meaning}</p>
