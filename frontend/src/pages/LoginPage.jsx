@@ -12,7 +12,7 @@ const LoginPage = () => {
   const [showPassword, setShowPassword] = useState(false)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
-  const { login } = useAuth()
+  const { login, demoMode } = useAuth()
   const { success, error: toastError } = useToast()
   const navigate = useNavigate()
 
@@ -66,6 +66,16 @@ const LoginPage = () => {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="card"
           >
+            {demoMode && (
+              <motion.div 
+                initial={{ opacity: 0, y: -10 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="bg-yellow-50 border border-yellow-200 text-yellow-800 px-4 py-3 rounded-lg mb-6 text-center"
+              >
+                <p className="font-medium">🎭 Demo Mode Active</p>
+                <p className="text-sm">Use any email/password to test the application</p>
+              </motion.div>
+            )}
             <form onSubmit={handleSubmit} className="space-y-6">
               {error && (
                 <motion.div 
