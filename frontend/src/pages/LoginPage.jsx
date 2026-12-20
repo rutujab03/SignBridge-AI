@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { motion } from 'framer-motion'
 import { Hand, Eye, EyeOff } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
+import { useToast } from '../context/ToastContext'
 import Navbar from '../components/Navbar'
 
 const LoginPage = () => {
@@ -11,6 +13,7 @@ const LoginPage = () => {
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
   const { login } = useAuth()
+  const { success, error: toastError } = useToast()
   const navigate = useNavigate()
 
   const handleSubmit = async (e) => {
@@ -20,9 +23,11 @@ const LoginPage = () => {
 
     try {
       await login(email, password)
+      success('Welcome back!', 'Login successful')
       navigate('/dashboard')
     } catch (err) {
       setError(err.response?.data?.detail || 'Login failed. Please check your credentials.')
+      toastError('Login Failed', err.response?.data?.detail || 'Please check your credentials')
     } finally {
       setLoading(false)
     }
@@ -32,24 +37,51 @@ const LoginPage = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       <div className="flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-md w-full">
-          <div className="text-center mb-8">
-            <div className="flex items-center justify-center space-x-2 mb-4">
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="max-w-md w-full"
+        >
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.2, duration: 0.6, type: 'spring' }}
+            className="text-center mb-8"
+          >
+            <motion.div 
+              animate={{ rotate: [0, 10, -10, 0] }}
+              transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
+              className="flex items-center justify-center space-x-2 mb-4"
+            >
               <Hand className="h-12 w-12 text-primary" />
-            </div>
-            <h2 className="text-3xl font-bold text-[#172B4D]">Welcome Back</h2>
+            </motion.div>
+            <h2 className="text-3xl font-bold gradient-text">Welcome Back</h2>
             <p className="text-gray-600 mt-2">Sign in to your account</p>
-          </div>
+          </motion.div>
 
-          <div className="card">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.3, duration: 0.6 }}
+            className="card"
+          >
             <form onSubmit={handleSubmit} className="space-y-6">
               {error && (
-                <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg">
+                <motion.div 
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg"
+                >
                   {error}
-                </div>
+                </motion.div>
               )}
 
-              <div>
+              <motion.div
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.4 }}
+              >
                 <label className="block text-sm font-medium text-gray-700 mb-2">
                   Email Address
                 </label>
@@ -61,9 +93,13 @@ const LoginPage = () => {
                   className="input-field"
                   placeholder="you@example.com"
                 />
-              </div>
+              </motion.div>
 
-              <div>
+              <motion.div
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.5 }}
+              >
                 <label className="block text-sm font-medium text-gray-700 mb-2">
                   Password
                 </label>
@@ -76,17 +112,23 @@ const LoginPage = () => {
                     className="input-field pr-10"
                     placeholder="••••••••"
                   />
-                  <button
+                  <motion.button
                     type="button"
                     onClick={() => setShowPassword(!showPassword)}
+                    whileTap={{ scale: 0.9 }}
                     className="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-500 hover:text-gray-700"
                   >
                     {showPassword ? <EyeOff className="h-5 w-5" /> : <Eye className="h-5 w-5" />}
-                  </button>
+                  </motion.button>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex items-center justify-between">
+              <motion.div
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: 0.6 }}
+                className="flex items-center justify-between"
+              >
                 <div className="flex items-center">
                   <input
                     type="checkbox"
@@ -96,30 +138,40 @@ const LoginPage = () => {
                     Remember me
                   </label>
                 </div>
-                <a href="#" className="text-sm text-primary hover:text-blue-600">
+                <a href="#" className="text-sm text-primary hover:text-blue-600 transition-colors">
                   Forgot password?
                 </a>
-              </div>
+              </motion.div>
 
-              <button
+              <motion.button
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.7 }}
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
                 type="submit"
                 disabled={loading}
                 className="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {loading ? 'Signing in...' : 'Sign In'}
-              </button>
+              </motion.button>
             </form>
 
-            <div className="mt-6 text-center">
+            <motion.div 
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.8 }}
+              className="mt-6 text-center"
+            >
               <p className="text-gray-600">
                 Don't have an account?{' '}
-                <Link to="/register" className="text-primary hover:text-blue-600 font-medium">
+                <Link to="/register" className="text-primary hover:text-blue-600 font-medium transition-colors">
                   Sign up
                 </Link>
               </p>
-            </div>
-          </div>
-        </div>
+            </motion.div>
+          </motion.div>
+        </motion.div>
       </div>
     </div>
   )
